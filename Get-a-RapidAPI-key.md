@@ -4,6 +4,17 @@ Use this guide to subscribe to the **TikTok LIVE Studio API Signer**, copy your 
 
 Screenshots were captured on **22 November 2026**. Red rectangles mark the controls to use. Account images and API keys are hidden; app screenshots use temporary demo settings. RapidAPI may change its layout, prices, or limits, so check the details shown on your own screen.
 
+If you lose your place, use these direct links:
+
+| Where you need to go | Direct link |
+| --- | --- |
+| Create an account (steps 1–2) | [RapidAPI signup](https://rapidapi.com/auth/sign-up) |
+| Sign in to an existing account | [RapidAPI sign-in](https://rapidapi.com/auth/login) |
+| Find the signer (step 3) | [API overview](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1) |
+| Choose or reopen a subscription (steps 4–5) | [Subscription plans](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/pricing) |
+| Run the sample and find your key (steps 6–7) | [Generate Frame Signature in Batch playground](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/playground/Generate%20Frame%20Signature%20in%20Batch) |
+| Get the app (steps 8–10) | [Latest app release](https://github.com/Loukious/TikTokStreamKeyGenerator/releases/latest) |
+
 ## 1. Open the signer page and sign up
 
 Open [TikTok LIVE Studio API Signer on RapidAPI](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1). Check that the API name is **Tiktok Live Studio API Signer** and the provider is **Loukious**. Click **Sign Up** in the top-right corner.
@@ -14,7 +25,7 @@ Already have a RapidAPI account? Click **Sign In**, log in, and continue with st
 
 ## 2. Create your RapidAPI account
 
-Choose **Signup with Google** or **Signup with Github**, or fill in **Username**, **Email**, **Password**, and **Confirm password**. For email signup, review the terms and privacy policy, select the agreement checkbox, and click **Next**. Complete any remaining account setup and email verification RapidAPI asks for, then sign in.
+On the [signup page](https://rapidapi.com/auth/sign-up), choose **Signup with Google** or **Signup with Github**, or fill in **Username**, **Email**, **Password**, and **Confirm password**. For email signup, review the terms and privacy policy, select the agreement checkbox, and click **Next**. Complete any remaining account setup and email verification RapidAPI asks for, then sign in.
 
 ![Signup page with Google signup, the account form, and Next highlighted](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/02-create-account.png)
 
@@ -36,27 +47,47 @@ At capture time, Basic was listed at **$0/month**, with **7,000 requests/day** a
 
 ## 5. Confirm the subscription
 
-Check the API name, selected plan, allowance, and **Total due today**. Click **Subscribe** to finish. Wait for RapidAPI to confirm the subscription before continuing.
+Check the API name, selected plan, allowance, and **Total due today**. Click **Subscribe** to finish. After a successful subscription, RapidAPI takes you directly to the **playground**. Continue there with step 6.
 
 The Basic checkout shown here says **Free Plan Subscription** and does not require a payment method. If you choose a paid plan or RapidAPI shows a different checkout, complete the billing details it requests after reviewing the total.
 
+Lost the checkout? Reopen [Subscription plans](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/pricing) and select your plan again. If you already subscribed, open the [playground](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/playground/Generate%20Frame%20Signature%20in%20Batch) instead.
+
 ![Basic checkout with the Subscribe button highlighted](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/05-confirm-subscription.png)
 
-## 6. Open the playground
+## 6. Continue in the playground
 
-Return to the signer page and click **Open playground** in the left sidebar. An endpoint will open. Keep the intended RapidAPI application selected in the **Application** dropdown; the default application is enough for a personal setup.
+After subscribing, you should already be in the playground. Select **Generate Frame Signature in Batch** in the left sidebar if a different endpoint is open. Keep the intended RapidAPI application selected in the **Application** dropdown; the default application is enough for a personal setup.
 
-You do not need to run an endpoint or submit a test request to obtain the key. These screenshots were taken without submitting a subscription, so the example still shows **Subscribe to run**; your account should have an active subscription from step 5.
+Lost this page? [Open the Generate Frame Signature in Batch playground directly](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/playground/Generate%20Frame%20Signature%20in%20Batch). You can also use **Open playground** on the [API overview](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1).
 
-![Signer page with Open playground highlighted](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/06-open-playground.png)
+The top-right button should say **Run**. If it says **Subscribe to run**, sign in to the account you subscribed with and check that step 5 completed.
 
-## 7. Copy your API key
+![Subscribed playground with the endpoint and Application dropdown highlighted](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/06-open-playground.png)
 
-Click **Code snippet** at the bottom of the playground. In the snippet, find the header named **x-rapidapi-key**. Select only the long key value after `x-rapidapi-key:` and copy it with **Ctrl+C** on Windows/Linux or **Command+C** on macOS. Leave out the header name, quotes, spaces, and the rest of the snippet.
+## 7. Run the sample, open Code snippet, and copy your key
+
+Use the [Generate Frame Signature in Batch playground](https://rapidapi.com/Loukious/api/tiktok-live-studio-api-signer1/playground/Generate%20Frame%20Signature%20in%20Batch) for all three actions below.
+
+### 7a. Click Run first
+
+Leave the supplied **PC (Windows)** sample body selected and click **Run** in the top-right corner. Wait for the request to finish. This sends a sample API request and opens the request/response panel at the bottom of the page.
+
+![Subscribed playground with Run highlighted before the request](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/07a-run-request.png)
+
+### 7b. Open the Code snippet tab
+
+In the panel that appeared after **Run**, click **Code snippet**, next to **Request** and **Response**. The screenshot below shows the panel after a successful **200 OK** response.
+
+![Response panel after Run with the Code snippet tab highlighted](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/07b-open-code-snippet.png)
+
+### 7c. Select and copy only the key value
+
+With **Target: Shell** and **Client: cURL**, find the line containing **x-rapidapi-key**. Select only the long key value after `x-rapidapi-key:` and copy it with **Ctrl+C** on Windows/Linux or **Command+C** on macOS. Leave out the header name, quotes, spaces, and the rest of the snippet. The red rectangle below marks the value to select.
 
 The screenshot hides the key. Copy the actual value from your own RapidAPI account. **X-RapidAPI-Host** is the API's hostname, not the key. The **Copy snippet** button copies the entire request, which cannot be pasted directly into the app's key field.
 
-![Code snippet pane with its tab and the x-rapidapi-key value highlighted; the key is hidden](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/07-copy-api-key.png)
+![Code snippet after Run with only the API key value highlighted; the key is hidden](https://raw.githubusercontent.com/wiki/Loukious/TikTokStreamKeyGenerator/images/rapidapi/07-copy-api-key.png)
 
 ## 8. Open the app's settings
 
